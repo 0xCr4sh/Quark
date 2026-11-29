@@ -1,0 +1,50 @@
+# CLion & JetBrains IDEs
+.idea/
+cmake-build-*/
+
+# Build directories
+build/
+out/
+bin/
+lib/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Clangd & LLVM cache
+.cache/
+.clangd/
+
+# Compiled Object files & Libraries
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.la
+*.lai
+*.so
+*.so.*
+*.dylib
+*.dll
+*.pch
+*.gch
+
+# Executables & Debug symbols
+*.exe
+*.out
+*.app
+*.dSYM/
+*.pdb
+
+# Operating System files
+.DS_Store
+*~
+*.swp
+*.swo
